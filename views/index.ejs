@@ -8,6 +8,9 @@
 </head>
 <body>
     <h1>All chats</h1>
+    <form action="/chats/new" method="GET">
+        <button>New Chat</button>
+    </form>
    <% for(let chat of chats){%>
     <div class="chat">
         <p>From : <%=chat.from %></p>
